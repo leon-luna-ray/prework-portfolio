@@ -1,4 +1,5 @@
-# Prework Portfolio 👋
+# Prework Portfolio
+This is my very first coding project assigned as prework for my coding bootcamp at University of Oregon. It is a basic HTML website with information about me. It has a short bio and a list of my featured coding projects. It is a single HTML page with CSS and Vanilla JavaScript, deployed on Netlify. It was originally a static HTML site that I have since refactored to pull all of my project content from Sanity.io.
 
 [![Deploy to Netlify](https://github.com/leon-luna-ray/prework-about-me/actions/workflows/deploy.yml/badge.svg?branch=master)](https://github.com/leon-luna-ray/prework-about-me/actions/workflows/deploy.yml)
 [![Website](https://img.shields.io/website?url=https%3A%2F%2Fprework-portfolio-rldev.netlify.app&label=website)](https://prework-portfolio-rldev.netlify.app/)
