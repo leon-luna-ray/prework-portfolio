@@ -71,7 +71,7 @@ section>h1 {
 
 .masthead {
   padding: 4em 0;
-  background-image: url('../img/code.jpg');
+  background-image: url('/img/code.jpg');
   min-height: 300px;
   background-attachment: fixed;
   background-position: left;

@@ -1,9 +1,9 @@
-import imageUrlBuilder from '@sanity/image-url';
+import { createImageUrlBuilder } from '@sanity/image-url';
 import { client, fetchHomePage } from './sanity';
 document.addEventListener('DOMContentLoaded', async () => {
   const data = await fetchHomePage();
   
-  const builder = imageUrlBuilder(client);
+  const builder = createImageUrlBuilder(client);
   const aboutSection = document.querySelector('.about');
   const projectSection = document.querySelector('.projects');
 
@@ -16,7 +16,7 @@ document.addEventListener('DOMContentLoaded', async () => {
 
   // Profile
   if (data?.profile) {
-    if (data?.profile.bio) {
+    if (data?.profile.bio && aboutSection) {
       const bio = document.createTextNode(data?.profile.bio);
 
       document.querySelector('.about .bio').appendChild(bio);
@@ -53,11 +53,11 @@ document.addEventListener('DOMContentLoaded', async () => {
       document.querySelector('#footer .social .website').appendChild(website);
     }
 
-    aboutSection.classList.remove('hidden');
+    aboutSection?.classList.remove('hidden');
   }
 
   // Projects
-  if (data?.projects.length) {
+  if (projectSection && data?.projects.length) {
     data?.projects.forEach((project) => {
       const listItem = document.createElement('li');
       const content = document.createElement('div');
@@ -81,15 +81,20 @@ document.addEventListener('DOMContentLoaded', async () => {
       image.alt = project.mainImage.altText || 'Project Image';
       imageLink.classList.add('image-link');
 
-      imageLink.href = project?.url;
-      imageLink.target = '_blank';
+      const mainLink = project.url || project.repository;
+
+      if (mainLink) {
+        imageLink.href = mainLink;
+        imageLink.target = '_blank';
+      }
       imageLink.appendChild(image);
 
-      projectLink.href = project?.url;
-      projectLink.target = '_blank';
-      projectLink.textContent = 'Launch';
-
-      links.appendChild(projectLink);
+      if (project.url) {
+        projectLink.href = project.url;
+        projectLink.target = '_blank';
+        projectLink.textContent = 'Launch';
+        links.appendChild(projectLink);
+      }
 
       if (project.repository) {
         codeLink.href = project.repository;
