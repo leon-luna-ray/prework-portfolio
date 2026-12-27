@@ -55,6 +55,5 @@ pnpm dev
 
 Author: Ray Luna
 
-- Email: [leon.luna.ray@gmail.com](mailto:leon.luna.ray@gmail.com)
 - GitHub: [leon-luna-ray](https://github.com/leon-luna-ray/)
 - Website: [https://www.rayluna.dev/](https://www.rayluna.dev/)
