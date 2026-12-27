@@ -1,8 +1,8 @@
 # Prework Portfolio
-[![Deploy to Netlify](https://github.com/leon-luna-ray/prework-about-me/actions/workflows/deploy.yml/badge.svg?branch=master)](https://github.com/leon-luna-ray/prework-about-me/actions/workflows/deploy.yml)
+[![Deploy to Netlify](https://github.com/leon-luna-ray/prework-portfolio/actions/workflows/deploy.yml/badge.svg?branch=master)](https://github.com/leon-luna-ray/prework-portfolio/actions/workflows/deploy.yml)
 [![Website](https://img.shields.io/website?url=https%3A%2F%2Fprework-portfolio-rldev.netlify.app&label=website)](https://prework-portfolio-rldev.netlify.app/)
-[![Last commit](https://img.shields.io/github/last-commit/leon-luna-ray/prework-about-me/master)](https://github.com/leon-luna-ray/prework-about-me/commits/master)
-[![Node version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fleon-luna-ray%2Fprework-about-me%2Fmaster%2Fpackage.json&query=%24.engines.node&label=node&color=339933)](./package.json)
+[![Last commit](https://img.shields.io/github/last-commit/leon-luna-ray/prework-portfolio/master)](https://github.com/leon-luna-ray/prework-portfolio/commits/master)
+[![Node version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fleon-luna-ray%2Fprework-portfolio%2Fmaster%2Fpackage.json&query=%24.engines.node&label=node&color=339933)](./package.json)
 
 My very first coding project, assigned as prework for the University of Oregon coding bootcamp. It began as a static HTML page and now loads its content from Sanity. Kept as a record of earlier work, and my current site is [www.rayluna.dev](https://www.rayluna.dev/).
 
@@ -49,7 +49,7 @@ pnpm dev
 ## Links
 
 - Live site: [https://prework-portfolio-rldev.netlify.app/](https://prework-portfolio-rldev.netlify.app/)
-- Repo: [https://github.com/leon-luna-ray/prework-about-me/](https://github.com/leon-luna-ray/prework-about-me/)
+- Repo: [https://github.com/leon-luna-ray/prework-portfolio/](https://github.com/leon-luna-ray/prework-portfolio/)
 
 ## Contact
 
